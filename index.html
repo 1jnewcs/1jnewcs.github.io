@@ -3549,7 +3549,14 @@ const SHARED_PHOTOS = Object.freeze({
   "Soft Hackle Streamer": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.EGo6tTJXwgR4_ULJY5q4eQHaE3%3Fr%3D0%26pid%3DApi&f=1&ipt=1694051dc0bc45a21b60945e09be150423b28e9f9deab45d001ef80998d496df&ipo=images",
   "Brahma Bugger": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse1.mm.bing.net%2Fth%2Fid%2FOIP.l7ru1tgPeV2MR297efXcZQHaEK%3Fr%3D0%26pid%3DApi&f=1&ipt=1b69cad84f4ec15d05467a60b8a0943cc09692635a7fdd9869f524e17c122879&ipo=images",
   "Moto\u2019s Minnow": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse4.mm.bing.net%2Fth%2Fid%2FOIP.SZLjLFZfYDkN49tpmdWUBwHaEK%3Fr%3D0%26pid%3DApi&f=1&ipt=0a76c2d8024db47fb0d4341ca8058afdecac4c2d49a5fa1b8d83304e9f340780&ipo=images",
-  "Matt\u2019s Monster Bugger": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP._zZjMwv56e-bmcHqRUnSaQHaFG%3Fr%3D0%26pid%3DApi&f=1&ipt=ee34fd0a951058f6443d2c959ea5d971bde80e47e3e59757d7cfaf2b4539529d&ipo=images"
+  "Matt\u2019s Monster Bugger": "https://external-content.duckduckgo.com/iu/?u=https%3A%2F%2Ftse2.mm.bing.net%2Fth%2Fid%2FOIP._zZjMwv56e-bmcHqRUnSaQHaFG%3Fr%3D0%26pid%3DApi&f=1&ipt=ee34fd0a951058f6443d2c959ea5d971bde80e47e3e59757d7cfaf2b4539529d&ipo=images",
+  "Speedy Sparkle Purple Haze": "https://news.orvis.com/wp-content/uploads/2019/07/speedhaze2.jpg",
+  "Clown Egg": "https://i.etsystatic.com/21212627/r/il/4fcf20/5661034704/il_1080xN.5661034704_g5je.jpg",
+  "Bird\u2019s Nest Sulphur Emerger": "https://i.pinimg.com/originals/5b/93/b6/5b93b662c1729f57b14f3feff2860c45.jpg",
+  "Micro Pheasant Tail Nymph": "https://taimen.com/hpeciai/845dceae915342a23a6b9cfe781eca42/eng_pl_Tungsten-BH-Micro-Pheasant-Tail-White-Natural-171716_1.jpg",
+  "Light Cahill Wet": "https://i.ytimg.com/vi/pnqty3n7C5Q/maxresdefault.jpg",
+  "Red Tag Wet Fly": "https://www.fish-fishingflies.co.uk/wp-content/uploads/2017/08/red-tag-eye-left.jpg",
+  "Sulphur Soft Hackle": "https://bigyflyco.com/cdn/shop/products/Soft-Hackle-Sulphur_1200x800.jpg"
 });
 function photoFor(n){return PH[n] || SHARED_PHOTOS[n] || "";}
 function flyThumb(n,cls){const src=photoFor(n);const ph=E('div','fly-thumb fly-thumb-ph'+(cls?' '+cls:''),'\uD83E\uDEB6');if(!src)return ph;const im=document.createElement('img');im.className='fly-thumb'+(cls?' '+cls:'');im.src=src;im.alt=n;im.loading='lazy';im.onerror=()=>{im.replaceWith(ph)};return im}
