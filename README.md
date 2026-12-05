@@ -11,104 +11,84 @@
 
 **Know what you can tie, before you sit down at the bench.**
 
-🌐 **Live site:** https://1jnewcs.github.io/
+Tell Fly Tracker which materials you own, and it shows you which flies you can tie right now, and which ones you're only a material or two away from.
 
-![status](https://img.shields.io/badge/status-live-brightgreen) ![patterns](https://img.shields.io/badge/patterns-403-blue) ![hosting](https://img.shields.io/badge/hosting-GitHub%20Pages-black) ![build](https://img.shields.io/badge/build%20step-none-lightgrey)
+### 👉 [Open Fly Tracker](https://1jnewcs.github.io/)
 
----
-
-## ✨ What it does
-
-| | Feature |
-|---|---|
-| 🪶 | **403 fly patterns**, each with a photo |
-| 🧵 | Track the materials you own |
-| ✅ | See what you can tie **right now** |
-| 🔜 | See what you're **one or two materials away** from tying |
-| 📋 | Tying steps, hooks, thread and sizes |
-| 🌊 | Live weather and river conditions |
-| 🌙 | Light, dark and system themes, 4 accent colors |
-| 🖨️ | Print-friendly guides |
-| 💾 | One-click backup and restore |
+Free to use. No account, no sign-up, no download. Works on your phone, tablet or computer.
 
 ---
 
-## 🧠 How it works
+## 🚀 Get started in 3 steps
 
-The whole app is **one file**: `index.html`. No installs, no build, no server.
-
-```
- 📱 Your browser
-      │
-      ├── 📄 index.html ──────── the app + the fly catalog
-      ├── 🖼️ fly-photos/ ──────── every fly photo (stored right here)
-      └── 💾 your device ──────── your materials and settings
-```
-
-- **🏠 Hosting:** GitHub Pages. Push to `main` and the site updates in about a minute.
-- **🔒 Your data stays with you.** Materials, notes and settings are saved in your own browser. Nothing is uploaded.
-- **🌐 Only two outside connections:** weather and river data.
+1. 🧵 **Open My Materials** and check off the materials and threads you own.
+2. ✅ **Go to Home.** You'll see how many flies you can tie right now, and which ones you're close to.
+3. 🪶 **Tap any fly** to open its photo, materials list and tying steps.
 
 ---
 
-## 📸 Photos
+## 🧭 Tour of the app
 
-Every photo lives in the `fly-photos/` folder, so they can't break when other websites change or disappear.
-
-- 🗂️ About 400 photos, around 13 MB total
-- 📐 Resized to a max of 900 pixels so the site stays fast
-- 🙋 Photos you add inside the app are saved in **that browser only**
-
-### ➕ Add or replace a photo
-
-1. 🔗 In `index.html`, put the new image link in that fly's photo entry. Right-click the image online and choose *Copy image address*.
-2. 🗑️ Replacing one? Delete the old file from `fly-photos/` first.
-3. ▶️ Run the helper script:
-   ```powershell
-   powershell -ExecutionPolicy Bypass -File .\Self-Host-Photos.ps1 -Html .\index.html
-   ```
-4. 👀 Open `index.new.html` and click around to check it.
-5. 🔁 Rename `index.new.html` to `index.html`, then commit and push.
-
-The script downloads each photo, shrinks it, saves it to `fly-photos/`, and links it in the page. It never touches your real `index.html`, and any photo that fails keeps its old link so nothing goes blank.
+| | Tab | What you'll find |
+|---|---|---|
+| 🏠 | **Home** | Flies you can tie now, plus the "almost there" list |
+| 🪶 | **All Flies** | The full catalog of 403 patterns. Filter by hatch or color, open any fly for its recipe, steps and photo |
+| 🧵 | **My Materials** | Check off what you own. Star the ones you always want to keep |
+| 📦 | **All Materials** | Every material, which flies use it, and what you're still missing |
+| 🌤️ | **Now** | Flies that match this month's hatches, plus live weather and river conditions |
+| 📖 | **Guide** | Leader rigs, knots, a hook size chart and tying basics. Print-friendly for the tackle box |
+| ℹ️ | **About** | How it works and keyboard shortcuts |
 
 ---
 
-## 💾 Backups
+## 💡 Handy tricks
 
-Use **Backup** in the app to save a file named `fly-tracker-backup-DATE.json`. Use **Restore** to load it back.
-
-It saves your materials, my flies, tied log, notes, theme and personal photos.
-
-> ⚠️ Your data lives in your browser. Clearing browser data erases it, so back up now and then.
-
----
-
-## 🌦️ Outside data
-
-| Source | Used for |
-|---|---|
-| ☁️ Open-Meteo | Weather |
-| 🌊 USGS Water Services | River flow and water temperature |
-
-If either is down, the rest of the app still works.
+- 🛒 **Copy Missing** copies a shopping list of every material you don't own yet, with the most-used ones first. Paste it into your notes or a message.
+- 🌙 **Light, Dark or System** theme, plus four accent colors, at the top of the page.
+- 📷 **Add your own photo** to any fly. It's saved on your device only.
+- 🖨️ **Print** the Guide pages and keep them at your bench or in the boat.
 
 ---
 
-## 📁 What's in this repo
+## 🔒 Your data stays with you
 
-```
-📄 index.html              the app
-🖼️ fly-photos/             all the fly photos
-🛠️ Self-Host-Photos.ps1    photo helper script
-📘 README.md               you are here
-```
+Your materials, stars, notes and custom flies are saved **in your own browser**. They aren't sent anywhere and nobody else can see them.
+
+The only outside connections are for weather and river data on the **Now** page.
+
+### 💾 Backups
+
+Because your data lives in your browser, clearing your browser data will erase it. To be safe:
+
+1. Press **Backup** on the Home page to save a file.
+2. To get your data back, or to move to another device, restore that file.
 
 ---
 
-## 🧪 Try it locally
+## ❓ Questions
 
-Double-click `index.html`. That's it. Keep the `fly-photos` folder next to it so the photos show up.
+**Do I need to make an account?**
+No. Just open the page and start.
+
+**Why is my inventory empty on my phone?**
+Your data is saved per device and browser. Use Backup on one device and Restore on the other.
+
+**A fly says I can tie it, but I don't have the exact color or size.**
+Material categories tell you the *type* of material a step needs. Always check the hook, thread, bead and dubbing details in the recipe before you tie.
+
+**Where do the patterns come from?**
+They're researched dressings, not a shop listing. Treat each recipe as a solid starting point and adjust it to your own bench.
+
+**The weather or river info isn't showing.**
+Those come from outside services. If they're down or your connection is slow, the rest of the app still works.
+
+---
+
+## 🌎 Made for
+
+Rocky Mountain trout water, with hatches and river data tuned for **Southwest Montana**. 🏔️
+
+Tight lines. 🎣
 
 ---
 
