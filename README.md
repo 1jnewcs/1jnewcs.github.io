@@ -156,3 +156,7 @@ README.md             this file
 - Photos added with Add Photo (this browser only) are not shared and are not in the repo.
 - The catalog is edited by hand in `index.html`; there is no admin UI.
 - Hotlinked images can be blocked by the source site, which is the reason for self-hosting.
+
+## Credits
+
+Developed with AI-assisted engineering: Claude (Anthropic), DeepSeek and Perplexity.
