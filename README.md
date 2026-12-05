@@ -86,7 +86,7 @@ Those come from outside services. If they're down or your connection is slow, th
 
 ## 🌎 Made for
 
-Rocky Mountain trout water, with hatches and river data tuned for **Southwest Montana**. 🏔️
+Rocky Mountain trout waters or anywhere trout swim, with hatches and river data tuned for **Southwest Montana**. 🏔️
 
 Tight lines. 🎣
 
