@@ -1748,7 +1748,7 @@ const LS='flyinv1',LSB='flybase1',LSC='flycustom1',LSN='flynotes1',LSSEEN='flyse
 const LSUI='flyui1',LSBACKUP='flybackup',LSTIED='flytied1',LSRECENT='flyrecent1';
 const LSWX_LAT='flywx_lat',LSWX_LON='flywx_lon',LSWX_LABEL='flywx_label';
 
-let inv=new Set(D.P), base=new Set(D.P), custom=[], notes={}, seen=null, threadOwned=new Set(), tied={}, recent=[];
+let inv=new Set(['bead','wire','brown_hackle','dub_tan','elk']), base=new Set(['bead','wire','brown_hackle','dub_tan','elk']), custom=[], notes={}, seen=null, threadOwned=new Set(), tied={}, recent=[];
 try{const s=localStorage.getItem(LS);if(s)inv=new Set(JSON.parse(s))}catch(e){}
 try{const b=localStorage.getItem(LSB);if(b)base=new Set(JSON.parse(b))}catch(e){}
 try{const c=localStorage.getItem(LSC);if(c)custom=JSON.parse(c)}catch(e){}
